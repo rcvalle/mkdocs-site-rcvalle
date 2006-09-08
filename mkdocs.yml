@@ -4,4 +4,5 @@ plugins:
         'index.md': 'https://rcvalle.com/notes/'
         'blog/index.md': 'https://rcvalle.com/notes/'
         'projects.md': 'https://rcvalle.com/notes/'
+        'exploits.md': 'https://rcvalle.com/notes/exploits/exploits-list'
 site_name: My Docs
