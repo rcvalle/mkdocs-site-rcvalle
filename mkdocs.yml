@@ -5,4 +5,6 @@ plugins:
         'blog/index.md': 'https://rcvalle.com/notes/'
         'projects.md': 'https://rcvalle.com/notes/'
         'exploits.md': 'https://rcvalle.com/notes/exploits/exploits-list'
+        'metasploit/index.md': 'https://rcvalle.com/notes/metasploit/metasploit-modules'
+        'metasploit/exploit.md': 'https://rcvalle.com/notes/metasploit/metasploit-exploit-modules'
 site_name: My Docs
