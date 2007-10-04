@@ -9,4 +9,5 @@ plugins:
         'metasploit/exploit.md': 'https://rcvalle.com/notes/metasploit/metasploit-exploit-modules'
         'metasploit/payload.md': 'https://rcvalle.com/notes/metasploit/metasploit-payload-modules'
         'vulnerabilities.md': 'https://rcvalle.com/notes/vulnerabilities/vulnerabilities-list'
+        'metasploit/auxiliary.md': 'https://rcvalle.com/notes/metasploit/metasploit-auxiliary-modules'
 site_name: My Docs
