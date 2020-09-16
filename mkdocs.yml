@@ -11,4 +11,13 @@ plugins:
         'vulnerabilities.md': 'https://rcvalle.com/notes/vulnerabilities/vulnerabilities-list'
         'metasploit/auxiliary.md': 'https://rcvalle.com/notes/metasploit/metasploit-auxiliary-modules'
         'articles.md': 'https://rcvalle.com/notes/articles/articles-list'
+        '2020-09-16-exploit-mitigations-for-rust.md': 'https://rcvalle.com/notes/2020-09-16-exploit-mitigations-for-rust'
+        '2020-09-16-rust-exploit-mitigations.md': 'https://rcvalle.com/notes/2020-09-16-exploit-mitigations-for-rust'
+        '2020-09-16-rust-lang-exploit-mitigations.md': 'https://rcvalle.com/notes/2020-09-16-exploit-mitigations-for-rust'
+        'blog/2020-09-16-exploit-mitigations-for-rust.md': 'https://rcvalle.com/notes/2020-09-16-exploit-mitigations-for-rust'
+        'blog/2020-09-16-rust-exploit-mitigations.md': 'https://rcvalle.com/notes/2020-09-16-exploit-mitigations-for-rust'
+        'blog/2020-09-16-rust-lang-exploit-mitigations.md': 'https://rcvalle.com/notes/2020-09-16-exploit-mitigations-for-rust'
+        'blog/2020/09/16/exploit-mitigations-for-rust.md': 'https://rcvalle.com/notes/2020-09-16-exploit-mitigations-for-rust'
+        'blog/archive/2020.md': 'https://rcvalle.com/notes/'
+        'blog/category/security.md': 'https://rcvalle.com/notes/'
 site_name: My Docs
