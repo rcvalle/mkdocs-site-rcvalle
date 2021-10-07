@@ -20,4 +20,7 @@ plugins:
         'blog/2020/09/16/exploit-mitigations-for-rust.md': 'https://rcvalle.com/notes/2020-09-16-exploit-mitigations-for-rust'
         'blog/archive/2020.md': 'https://rcvalle.com/notes/'
         'blog/category/security.md': 'https://rcvalle.com/notes/'
+        'rust-cfi-design-doc.md': 'https://rcvalle.com/notes/rust/rust-cfi-design-doc'
+        'docs/rust-cfi-design-doc.md': 'https://rcvalle.com/notes/rust/rust-cfi-design-doc'
+        'docs/rust-cfi-design-doc.pdf/index.md': 'https://rcvalle.com/notes/rust/rust-cfi-design-doc'
 site_name: My Docs
