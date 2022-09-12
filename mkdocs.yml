@@ -23,4 +23,7 @@ plugins:
         'rust-cfi-design-doc.md': 'https://rcvalle.com/notes/rust/rust-cfi-design-doc'
         'docs/rust-cfi-design-doc.md': 'https://rcvalle.com/notes/rust/rust-cfi-design-doc'
         'docs/rust-cfi-design-doc.pdf/index.md': 'https://rcvalle.com/notes/rust/rust-cfi-design-doc'
+        'rust-exploit-mitigations.md': 'https://rcvalle.com/notes/rust/rust-exploit-mitigations'
+        'docs/rust-exploit-mitigations.md': 'https://rcvalle.com/notes/rust/rust-exploit-mitigations'
+        'docs/rust-exploit-mitigations.pdf/index.md': 'https://rcvalle.com/notes/rust/rust-exploit-mitigations'
 site_name: My Docs
