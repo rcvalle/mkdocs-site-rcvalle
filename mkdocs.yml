@@ -26,4 +26,11 @@ plugins:
         'rust-exploit-mitigations.md': 'https://rcvalle.com/notes/rust/rust-exploit-mitigations'
         'docs/rust-exploit-mitigations.md': 'https://rcvalle.com/notes/rust/rust-exploit-mitigations'
         'docs/rust-exploit-mitigations.pdf/index.md': 'https://rcvalle.com/notes/rust/rust-exploit-mitigations'
+        '2023-12-09-llvm-cfi-and-cross-language-llvm-cfi-support-for-rust.md': 'https://rcvalle.com/notes/2023-12-09-llvm-cfi-support-for-rust'
+        '2023-12-09-llvm-cfi-support-for-rust.md': 'https://rcvalle.com/notes/2023-12-09-llvm-cfi-support-for-rust'
+        'blog/2023-12-09-llvm-cfi-and-cross-language-llvm-cfi-support-for-rust.md': 'https://rcvalle.com/notes/2023-12-09-llvm-cfi-support-for-rust'
+        'blog/2023-12-09-llvm-cfi-support-for-rust.md': 'https://rcvalle.com/notes/2023-12-09-llvm-cfi-support-for-rust'
+        'blog/2023/12/09/llvm-cfi-and-cross-language-llvm-cfi-support-for-rust.md': 'https://rcvalle.com/notes/2023-12-09-llvm-cfi-support-for-rust'
+        'blog/2023/12/09/llvm-cfi-support-for-rust.md': 'https://rcvalle.com/notes/2023-12-09-llvm-cfi-support-for-rust'
+        'blog/archive/2023.md': 'https://rcvalle.com/notes/'
 site_name: My Docs
