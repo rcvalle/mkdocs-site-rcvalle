@@ -33,4 +33,6 @@ plugins:
         'blog/2023/12/09/llvm-cfi-and-cross-language-llvm-cfi-support-for-rust.md': 'https://rcvalle.com/notes/2023-12-09-llvm-cfi-support-for-rust'
         'blog/2023/12/09/llvm-cfi-support-for-rust.md': 'https://rcvalle.com/notes/2023-12-09-llvm-cfi-support-for-rust'
         'blog/archive/2023.md': 'https://rcvalle.com/notes/'
+        'rust-heap-partitioning-design-doc.md': 'https://rcvalle.com/notes/rust/rust-heap-partitioning-design-doc'
+        'docs/rust-heap-partitioning-design-doc.md': 'https://rcvalle.com/notes/rust/rust-heap-partitioning-design-doc'
 site_name: My Docs
