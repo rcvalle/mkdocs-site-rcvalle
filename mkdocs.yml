@@ -35,4 +35,5 @@ plugins:
         'blog/archive/2023.md': 'https://rcvalle.com/notes/'
         'rust-heap-partitioning-design-doc.md': 'https://rcvalle.com/notes/rust/rust-heap-partitioning-design-doc'
         'docs/rust-heap-partitioning-design-doc.md': 'https://rcvalle.com/notes/rust/rust-heap-partitioning-design-doc'
+        'about.md': 'https://rcvalle.com/notes/about/about-me'
 site_name: My Docs
