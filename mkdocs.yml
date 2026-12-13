@@ -36,4 +36,11 @@ plugins:
         'rust-heap-partitioning-design-doc.md': 'https://rcvalle.com/notes/rust/rust-heap-partitioning-design-doc'
         'docs/rust-heap-partitioning-design-doc.md': 'https://rcvalle.com/notes/rust/rust-heap-partitioning-design-doc'
         'about.md': 'https://rcvalle.com/notes/about/about-me'
+        '2026-12-13-server-and-hardened-exploit-benchmarks.md': 'https://rcvalle.com/notes/2026-12-13-server-and-hardened-exploit-benchmarks'
+        '2026-12-13-server-side-and-hardened-exploitation-benchmarks.md': 'https://rcvalle.com/notes/2026-12-13-server-and-hardened-exploit-benchmarks'
+        'blog/2026-12-13-server-and-hardened-exploit-benchmarks.md': 'https://rcvalle.com/notes/2026-12-13-server-and-hardened-exploit-benchmarks'
+        'blog/2026-12-13-server-side-and-hardened-exploitation-benchmarks.md': 'https://rcvalle.com/notes/2026-12-13-server-and-hardened-exploit-benchmarks'
+        'blog/2026/12/13/server-and-hardened-exploit-benchmarks.md': 'https://rcvalle.com/notes/2026-12-13-server-and-hardened-exploit-benchmarks'
+        'blog/2026/12/13/server-side-and-hardened-exploitation-benchmarks.md': 'https://rcvalle.com/notes/2026-12-13-server-and-hardened-exploit-benchmarks'
+        'blog/archive/2026.md': 'https://rcvalle.com/notes/'
 site_name: My Docs
