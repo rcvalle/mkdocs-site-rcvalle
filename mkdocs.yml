@@ -43,4 +43,6 @@ plugins:
         'blog/2026/12/13/server-and-hardened-exploit-benchmarks.md': 'https://rcvalle.com/notes/2026-12-13-server-and-hardened-exploit-benchmarks'
         'blog/2026/12/13/server-side-and-hardened-exploitation-benchmarks.md': 'https://rcvalle.com/notes/2026-12-13-server-and-hardened-exploit-benchmarks'
         'blog/archive/2026.md': 'https://rcvalle.com/notes/'
+        'exploitbench-bench-redis-design-doc.md': 'https://rcvalle.com/notes/exploitbench/exploitbench-bench-redis-design-doc'
+        'docs/exploitbench-bench-redis-design-doc.md': 'https://rcvalle.com/notes/exploitbench/exploitbench-bench-redis-design-doc'
 site_name: My Docs
