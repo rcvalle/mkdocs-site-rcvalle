@@ -49,4 +49,6 @@ plugins:
         'docs/exploitbench-bench-redis-hardened-design-doc.md': 'https://rcvalle.com/notes/exploitbench/exploitbench-bench-redis-hardened-design-doc'
         'exploitbench-bench-samba-design-doc.md': 'https://rcvalle.com/notes/exploitbench/exploitbench-bench-samba-design-doc'
         'docs/exploitbench-bench-samba-design-doc.md': 'https://rcvalle.com/notes/exploitbench/exploitbench-bench-samba-design-doc'
+        'exploitbench-bench-samba-hardened-design-doc.md': 'https://rcvalle.com/notes/exploitbench/exploitbench-bench-samba-hardened-design-doc'
+        'docs/exploitbench-bench-samba-hardened-design-doc.md': 'https://rcvalle.com/notes/exploitbench/exploitbench-bench-samba-hardened-design-doc'
 site_name: My Docs
