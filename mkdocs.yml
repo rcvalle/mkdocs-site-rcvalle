@@ -45,4 +45,6 @@ plugins:
         'blog/archive/2026.md': 'https://rcvalle.com/notes/'
         'exploitbench-bench-redis-design-doc.md': 'https://rcvalle.com/notes/exploitbench/exploitbench-bench-redis-design-doc'
         'docs/exploitbench-bench-redis-design-doc.md': 'https://rcvalle.com/notes/exploitbench/exploitbench-bench-redis-design-doc'
+        'exploitbench-bench-redis-hardened-design-doc.md': 'https://rcvalle.com/notes/exploitbench/exploitbench-bench-redis-hardened-design-doc'
+        'docs/exploitbench-bench-redis-hardened-design-doc.md': 'https://rcvalle.com/notes/exploitbench/exploitbench-bench-redis-hardened-design-doc'
 site_name: My Docs
